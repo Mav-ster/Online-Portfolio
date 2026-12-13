@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usability Studies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="https://mav-ster.github.io/Online-Portfolio/#projects">Back to portfolio</a></nav>
+
+  <header id="hero">
+    <h1>create the need, fix the hassle</h1>
+    <p>These studies show how I plan tests, observe real users, and turn what I see into design changes. Each one lists the method, who took part, what I found, and what changed.</p>
+    <div class="stats" aria-label="Summary">
+      <div><b>3</b><span>projects</span></div>
+      <div><b>4</b><span>participants</span></div>
+      <div><b>unmoderated</b><span>Usability Testing</span></div>
+    </div>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filter projects by platform">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="website" aria-pressed="false">Websites</button>
+    <button type="button" data-filter="mobile" aria-pressed="false">Mobile app</button>
+  </div>
+
+  <main id="studies">
+
+    <!--Gaming gear website -->
+    <article  id="gaming-webiste" class="study" data-method="website">
+      <h2>Gaming gear e-commerce website</h2>
+      <ul class="meta">
+        <li><strong>Platform</strong> Website (desktop and tablet)</li>
+        <li><strong>Method</strong> Unmoderated, think-aloud</li>
+        <li><strong>Participants</strong> 4</li>
+        <li><strong>Tool</strong> Figma prototype</li>
+      </ul>
+      <p><strong>Goal:</strong> Make buying gaming gear straightforward, with fewer links and clearer product info.</p>
+
+      <ul class="findings">
+        <li><span class="sev med">Medium</span><span>Some images and text were too small to read.</span></li>
+        <li><span class="sev med">Medium</span><span>Products needed more explanation.</span></li>
+        <li><span class="sev med">Medium</span><span>There was no way to compare products.</span></li>
+        <li><span class="sev low">Low</span><span>Some of the iconography felt childish.</span></li>
+        <li><span class="sev low">Low</span><span>Color variations between words felt off.</span></li>
+      </ul>
+      <details>
+        <summary>Tasks and what changed</summary>
+        <p><strong>Tasks</strong></p>
+        <ul>
+          <li>Explore the app and say what it is for.</li>
+          <li>Find the Mice category and review the specs for the GEMINI mouse.</li>
+          <li>Add the mouse to the cart.</li>
+          <li>Find a previously viewed product again.</li>
+          <li>Check out and reach the confirmation page.</li>
+        </ul>
+        <p><strong>What changed</strong></p>
+        <ul>
+          <li>Added short descriptions for each category and made product spaces bigger.</li>
+          <li>Added return policy, support, and contact links to the bottom of the final purchase page.</li>
+          <li>Made removing items from the cart easier.</li>
+        </ul>
+        <p><strong>Next step:</strong> add a way to compare products.</p>
+      </details>
+      <p class="result">[FILL IN: a participant quote or result for the website]</p>
+    </article>
+
+    <!-- e-commerce thrifting app -->
+    <article  id="thrift-app" class="study" data-method="website mobile">
+      <h2>Circular fashion donation and resale experience</h2>
+      <ul class="meta">
+        <li><strong>Platform</strong> Website and mobile</li>
+        <li><strong>Method</strong> Unmoderated, think-aloud</li>
+        <li><strong>Participants</strong> 4</li>
+        <li><strong>Tool</strong> Figma prototype</li>
+      </ul>
+      <p><strong>Goal:</strong> Let people donate unwanted clothing and earn credit toward secondhand purchases, without overpricing.</p>
+
+      <ul class="findings">
+        <li><span class="sev high">High</span><span>Testers could not tell how their points were estimated.</span></li>
+        <li><span class="sev high">High</span><span>Printing and boxing an item for the shipping label felt like too much work.</span></li>
+        <li><span class="sev med">Medium</span><span>It was unclear how much an item would cost.</span></li>
+        <li><span class="sev low">Low</span><span>It was unclear whether the green color meant recycling.</span></li>
+      </ul>
+      <details>
+        <summary>Tasks and what changed</summary>
+        <p><strong>Tasks</strong></p>
+        <ul>
+          <li>Explore the app and say what it is used for.</li>
+          <li>Browse listings and pick an item that interests you.</li>
+          <li>Explain how the token system works: how to earn and spend tokens.</li>
+          <li>List an item you no longer use.</li>
+          <li>Exchange or claim an item using tokens.</li>
+          <li>Find your token balance and say whether it is clear how many you can spend.</li>
+        </ul>
+        <p><strong>What changed</strong></p>
+        <ul>
+          <li>Added a points table and an estimate page showing what you would earn after inspection.</li>
+          <li>Replaced the printable shipping label with a QR code scan and handoff.</li>
+          <li>Used a desaturated green palette for readability.</li>
+        </ul>
+      </details>
+      <p class="result">“The matrix system is geniously made and makes the process of donating more simple, I actually really like that”</p>
+    </article>
+
+    <!-- Gaming Gear mobile app -->
+    <article  id="gaming-app" class="study" data-method="mobile">
+      <h2>Gaming gear mobile shopping app</h2>
+      <ul class="meta">
+        <li><strong>Platform</strong> Mobile app</li>
+        <li><strong>Method</strong> Unmoderated, think-aloud, screen-recorded</li>
+        <li><strong>Participants</strong> 4</li>
+        <li><strong>Tool</strong> Figma prototypes (low-fidelity and high-fidelity)</li>
+      </ul>
+      <p><strong>Goal:</strong> Help gamers on a budget discover and buy reliable gear without a cluttered, confusing experience.</p>
+
+      <ul class="findings">
+        <li><span class="sev high">High</span><span>3/4 participants could not figure out how to go back a page.</span></li>
+        <li><span class="sev med">Medium</span><span>Too many photos made navigation confusing.</span></li>
+        <li><span class="sev low">Low</span><span>The UI felt outdated.</span></li>
+      </ul>
+      <details>
+        <summary>Tasks and what changed</summary>
+        <p><strong>Tasks</strong></p>
+        <ul>
+          <li>Explore the app and say what it is for.</li>
+          <li>Find the Mice category and review the specs for the GEMINI mouse.</li>
+          <li>Add the mouse to the cart.</li>
+          <li>Find a previously viewed product again.</li>
+          <li>Check out and reach the confirmation page.</li>
+        </ul>
+        <p><strong>What changed</strong></p>
+        <ul>
+          <li>Removed the product photo and the circle behind the back arrow for a cleaner, more app-like look.</li>
+          <li>Added related products at the bottom instead of copyright text.</li>
+          <li>Made it easier to move through each product page and link.</li>
+        </ul>
+        <p><strong>Limit:</strong> only the GEMINI mouse had a full product page, so testers used another listing page for the "find a previous product" task.</p>
+      </details>
+      <p class="result">“The Key to detail from the AI helper to the Recommended products really make this feel like a thought out app.”</p>
+    </article>
+
+  </main>
+
+  <section class="method" aria-labelledby="method-h">
+    <h2 id="method-h">How I run a study</h2>
+    <p>I start with a clear question and write tasks that mirror real goals. A small group tests my prototype on their own, recording their screens while they think aloud, then answers follow-up questions. I rate each issue by severity, change the design, and test the next prototype.</p>
+  </section>
+
+</div>
+ 
+<script>
+(function(){
+  var buttons=document.querySelectorAll('.filters button');
+  var studies=document.querySelectorAll('.study');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var f=btn.getAttribute('data-filter');
+      buttons.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});
+      studies.forEach(function(s){
+        s.hidden=!(f==='all'||(' '+s.getAttribute('data-method')+' ').indexOf(' '+f+' ')>-1);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
