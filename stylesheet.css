@@ -505,7 +505,7 @@ nav a:active{
 	text-decoration: none;
 	background-color:#58558f;
 	border-radius:10px;
-	padding:5%;
+	padding:5px;
 	display:inline-flex;
 	white-space:nowrap;
 	transition: transform .3s ease ;
@@ -560,4 +560,282 @@ nav a:active{
 footer{
 	color:white;
 	text-align: center;
+}
+
+
+/* UI page design */
+.wrap{
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 0 5% 4rem;
+	color: white;
+	font-family: "Bricolage Grotesque", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 271;
+	font-style: normal;
+	font-variation-settings: "wdth" 83.8;
+	line-height: 1.6;
+}
+.wrap [hidden]{
+	display: none;
+}
+
+/* back link (overrides the portfolio's big header nav links) */
+.wrap > nav{
+	background: none;
+	padding: 1.5rem 0 0;
+}
+.wrap > nav a:link,
+.wrap > nav a:visited{
+	display: inline-block;
+	margin: 0;
+	font-size: 1rem;
+	color: #A282EB;
+}
+.wrap > nav a:hover{
+	color: #EA81CD;
+}
+
+/* hero (overrides the sticky purple site header rule) */
+.wrap #hero{
+	position: static;
+	display: block;
+	background: none;
+	box-shadow: none;
+	z-index: auto;
+	padding: 3rem 0 2rem;
+}
+.wrap #hero h1{
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-weight: normal;
+	font-size: clamp(2rem, 6vw, 3.5rem);
+	line-height: 1.1;
+	color: #9574EB;
+	text-shadow: 3px 3px #EA81CD;
+	margin-bottom: 1rem;
+	animation: slideDownAnimation 1s cubic-bezier(0.68,-0.55,0.27,1.55) both;
+}
+.wrap #hero p{
+	color: #A4C5EA;
+	max-width: 60ch;
+	font-size: 1.1rem;
+}
+
+/* stats pill */
+.wrap .stats{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem 2.5rem;
+	width: fit-content;
+	margin-top: 2rem;
+	padding: .8rem 2rem;
+	background-color: #58558F;
+	border-radius: 90px;
+	box-shadow: 3px 3px 2px 1px black;
+}
+.wrap .stats div{
+	text-align: center;
+}
+.wrap .stats b{
+	display: block;
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-weight: normal;
+	font-size: 1.5rem;
+	color: #FFD54A;
+}
+.wrap .stats span{
+	font-size: .8rem;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #C28CE9;
+}
+
+/* filter buttons */
+.wrap .filters{
+	display: flex;
+	flex-wrap: wrap;
+	gap: .75rem;
+	margin: 1.5rem 0 2rem;
+}
+.wrap .filters button{
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-size: 1rem;
+	color: white;
+	background-color: #58558F;
+	border: none;
+	border-radius: 10px;
+	padding: .7rem 1.3rem;
+	cursor: pointer;
+	transition: .2s ease-out;
+}
+.wrap .filters button:hover{
+	background-color: #353357;
+}
+.wrap .filters button:active{
+	transform: translateY(3px);
+}
+.wrap .filters button[aria-pressed="true"]{
+	background-color: #EA81CD;
+	color: #161417;
+}
+.wrap .filters button:focus-visible{
+	outline: 2px solid #FFD54A;
+	outline-offset: 3px;
+}
+
+/* study cards */
+.wrap #studies{
+	display: grid;
+	gap: 2rem;
+}
+.wrap .study{
+	background-color: #201e23;
+	border-bottom: 3px solid #58558F;
+	border-radius: 12px;
+	padding: 1.75rem;
+	box-shadow: 5px 5px 15px 0 rgba(0,0,0,.5);
+	transition: .3s ease-in-out;
+}
+.wrap .study:hover{
+	background-color: #363538;
+	border-bottom-color: #EA81CD;
+}
+.wrap .study:active{
+	transform: none; /* the portfolio's .study:active button press shouldn't move the card */
+}
+.wrap .study h2{
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-weight: normal;
+	font-size: 1.6rem;
+	letter-spacing: 1px;
+	color: #9574EB;
+	text-shadow: 2px 2px #58558F;
+	margin-bottom: 1rem;
+}
+.wrap .study > p{
+	margin-bottom: .5rem;
+}
+.wrap .study strong{
+	font-weight: normal;
+	color: #C28CE9;
+}
+
+/* meta list */
+.wrap .meta{
+	list-style: none;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+	gap: .6rem 1.5rem;
+	margin-bottom: 1.25rem;
+	font-size: .95rem;
+}
+.wrap .meta strong{
+	display: block;
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-size: .75rem;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+/* findings + severity tags */
+.wrap .findings{
+	list-style: none;
+	display: grid;
+	gap: .7rem;
+	margin: 1.25rem 0;
+}
+.wrap .findings li{
+	display: flex;
+	align-items: flex-start;
+	gap: .8rem;
+}
+.wrap .sev{
+	flex-shrink: 0;
+	min-width: 5.5rem;
+	text-align: center;
+	padding: .1rem .8rem;
+	border-radius: 90px;
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-size: .75rem;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	color: #161417;
+	box-shadow: 2px 2px 0 black;
+}
+.wrap .sev.high{ background-color: #EA81CD; }
+.wrap .sev.med{  background-color: #FFD54A; }
+.wrap .sev.low{  background-color: #A4C5EA; }
+
+/* tasks and what changed */
+.wrap details{
+	margin-top: 1.25rem;
+	padding-top: 1rem;
+	border-top: 2px dashed #58558F;
+}
+.wrap summary{
+	cursor: pointer;
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	color: #C28CE9;
+	transition: .2s ease-out;
+}
+.wrap summary:hover{
+	color: #EA81CD;
+}
+.wrap details p{
+	margin-top: 1rem;
+}
+.wrap details ul{
+	list-style: square;
+	padding-left: 1.5rem;
+	margin: .5rem 0 0;
+}
+.wrap details li{
+	margin-bottom: .3rem;
+}
+
+/* quote / result */
+.wrap .result{
+	margin-top: 1.5rem;
+	padding-left: 1rem;
+	border-left: 3px solid #EA81CD;
+	font-style: italic;
+	color: #C28CE9;
+}
+
+/* how I run a study */
+.wrap .method{
+	margin-top: 3.5rem;
+}
+.wrap .method h2{
+	font-family: Consolas, "Andale Mono", "Lucida Console", Monaco, "Courier New", monospace;
+	font-weight: normal;
+	font-size: clamp(1.8rem, 4vw, 2.5rem);
+	letter-spacing: 5px;
+	color: #9574EB;
+	margin-bottom: 1rem;
+}
+.wrap .method p{
+	max-width: 65ch;
+	color: #A4C5EA;
+}
+
+/* mobile */
+@media (max-width: 600px){
+	.wrap .stats{
+		width: 100%;
+		justify-content: space-around;
+		border-radius: 30px;
+		padding: .8rem 1rem;
+		gap: 1rem;
+	}
+	.wrap .study{
+		padding: 1.25rem;
+	}
+	.wrap .sev{
+		min-width: 4.5rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce){
+	.wrap #hero h1{ animation: none; }
 }
