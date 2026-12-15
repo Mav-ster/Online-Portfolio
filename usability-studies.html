@@ -156,11 +156,11 @@
  
 <script>
 (function(){
-  var buttons=document.querySelectorAll('.filters button');
-  var studies=document.querySelectorAll('.study');
+  const buttons = document.querySelectorAll('.filters button');
+  const studies = document.querySelectorAll('.study');
   buttons.forEach(function(btn){
     btn.addEventListener('click',function(){
-      var f=btn.getAttribute('data-filter');
+      const f=btn.getAttribute('data-filter');
       buttons.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});
       studies.forEach(function(s){
         s.hidden=!(f==='all'||(' '+s.getAttribute('data-method')+' ').indexOf(' '+f+' ')>-1);
@@ -169,5 +169,8 @@
   });
 })();
 </script>
+<footer>
+    © 2026 Mavi Reyes All Rights Reserved 
+</footer>
 </body>
 </html>
